@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**abdulbasitx72/abdulbasitx72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Abdul Basit 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Computer Science Student | AI Builder | Aspiring Cyber Security Professional</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Building useful applications, exploring AI, and learning how technology works.
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Computer Science student at AIOU.
+- 🤖 Interested in Artificial Intelligence and building AI-powered applications.
+- 🔐 Aspiring Cyber Security professional.
+- 🚀 Learning by building real-world projects.
+- 🌱 Always exploring new technologies and ideas.
+
+### 🛠️ Current Projects
+
+- **Veyra AI** — An AI-powered learning application.
+- **AccessMate** — Student campus management services.
+
+### 🎯 Current Goals
+
+- Improve my programming skills.
+- Build useful AI applications.
+- Explore Cyber Security.
+- Contribute to open-source projects.
+
+### 🤝 Connect With Me
+
+- GitHub: [@abdulbasitx72](https://github.com/abdulbasitx72)
+- LinkedIn: [Connect with me](https://www.linkedin.com/)
+
+---
+
+<p align="center">
+  <i>Learn today. Build tomorrow. Secure the future.</i>
+</p>
