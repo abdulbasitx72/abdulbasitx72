@@ -1,38 +1,57 @@
-
 <h1 align="center">Hi, I'm Abdul Basit 👋</h1>
 
-<h3 align="center">Computer Science Student | AI Builder | Aspiring Cyber Security Professional</h3>
+<h3 align="center">CS Student · Aspiring Cyber Security Professional · AI Builder</h3>
 
 <p align="center">
-  Building useful applications, exploring AI, and learning how technology works.
+  📍 Islamabad, Pakistan · 🎓 Allama Iqbal Open University (AIOU)<br>
+  I build practical AI tools and learn by shipping real projects in public.
+</p>
+
+<p align="center">
+  <a href="https://github.com/abdulbasitx72">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/abdul-basit-04a800455">LinkedIn</a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## About me
 
-- 🎓 Computer Science student at AIOU.
-- 🤖 Interested in Artificial Intelligence and building AI-powered applications.
-- 🔐 Aspiring Cyber Security professional.
-- 🚀 Learning by building real-world projects.
-- 🌱 Always exploring new technologies and ideas.
+- 🎓 Computer Science student at AIOU
+- 🔐 Aspiring cyber security professional — interested in phishing, scams, and safer browsing
+- 🤖 Building AI-powered applications that solve everyday problems
+- 🌱 Currently learning: software development, AI integration, and cyber security fundamentals
+- 🚀 Building in public: one project, one demo, and one lesson at a time
 
-### 🛠️ Current Projects
+## Featured projects
 
-- **Veyra AI** — An AI-powered learning application.
-- **AccessMate** — Student campus management services.
+### 🛡️ [ScamShieldAI](https://github.com/abdulbasitx72/ScamShieldAI)
+A safety assistant that helps people spot phishing links, scam messages, fake job ads, and other browser-based attacks before they click.
 
-### 🎯 Current Goals
+### 🎓 [Veyra-AI](https://github.com/abdulbasitx72/Veyra-AI)
+Your personal AI tutor — an AI-powered learning application.
 
-- Improve my programming skills.
-- Build useful AI applications.
-- Explore Cyber Security.
-- Contribute to open-source projects.
+### 🧾 [clarify](https://github.com/abdulbasitx72/clarify)
+A multimodal assistant that explains reports, bills, and receipts in simple language, so complex documents are easier to understand.
 
-### 🤝 Connect With Me
+## Tech I use
+
+- **Languages:** TypeScript, JavaScript
+- **Frontend:** React, Vite, Tailwind CSS
+- **Backend:** Node.js, Express
+- **Tools:** Git, GitHub
+- **Exploring:** AI APIs, cyber security, game development, and creative video tools
+
+## What I'm working on
+
+- Making my projects stronger, safer, and easier to use
+- Improving my programming and problem-solving skills
+- Learning cyber security by building defensive tools
+- Sharing demos and lessons from what I build
+
+## Connect with me
 
 - GitHub: [@abdulbasitx72](https://github.com/abdulbasitx72)
-- LinkedIn: [https://www.linkedin.com/in/abdul-basit-04a800455?utm_source=share_via&utm_content=profile&utm_medium=member_android]
+- LinkedIn: [Abdul Basit](https://www.linkedin.com/in/abdul-basit-04a800455)
 
 ---
 
